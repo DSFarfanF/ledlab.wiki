@@ -13,7 +13,3 @@ En caso de desarrollar una estructura de protección o presentación, se conside
 No se contempla actualmente la fabricación de un case definitivo.
 
 Se deja abierta la posibilidad de desarrollar una estructura transparente que proteja el montaje sin impedir la observación de sus componentes.
-
-# Evidencias de implementación
-
-Pendiente de incorporar.
