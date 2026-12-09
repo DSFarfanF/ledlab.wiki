@@ -18,15 +18,3 @@ La propuesta busca que el usuario no sea únicamente un espectador, sino que pue
 # Palabras clave
 
 LED, diodo semiconductor, unión PN, polarización directa, polarización inversa, fotodetección, fotodiodo, fotocorriente, transistores, amplificación analógica, conversión analógico-digital, ESP32, PWM, Bluetooth, procesamiento de señales.
-
-# Póster o brochure
-
-Pendiente de elaboración.
-
-# Imagen tipo banner
-
-Pendiente de elaboración.
-
-# Vídeo del proyecto
-
-Pendiente de elaboración.
