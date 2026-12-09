@@ -1,16 +1,15 @@
-# Título del proyecto
-
-Pequeño laboratorio de sensores LED
+# Pequeño laboratorio de sensores LED
 
 # Integrantes
 
-Autor: [Nombre del estudiante]
+David Santiago Farfán Fontalvo
 
 # Descripción e introducción
 
-El Pequeño laboratorio de sensores LED es una propuesta didáctica e interactiva que busca explorar, mediante experimentación directa, algunos principios fundamentales de los semiconductores y el procesamiento electrónico de señales.
+El Pequeño laboratorio de sensores LED es una propuesta didáctica que busca explorar algunos principios fundamentales de los semiconductores y el procesamiento electrónico de señales.
 
-El proyecto utiliza diodos LED amarillos convencionales como sensores de luz, aprovechando su comportamiento cuando se encuentran polarizados inversamente. A partir de esta señal se presentan dos métodos de procesamiento: uno completamente analógico, basado en transistores, y otro digital, mediante un microcontrolador ESP32.
+El proyecto utiliza diodos LED amarillos convencionales como sensores de luz, aprovechando su comportamiento cuando se encuentran polarizados inversamente, a modo de fotodiodos de fácil acceso. A partir de esta señal se presentan dos métodos de procesamiento:
+uno completamente analógico, basado en transistores, y otro digital, mediante un microcontrolador ESP32.
 
 En una segunda experiencia se emplean dos LED sensores dispuestos consecutivamente para estimar la posición horizontal de una fuente luminosa. Los resultados se transmiten inalámbricamente a un teléfono Android, donde pueden observarse mediante una aplicación desarrollada en MIT App Inventor.
 
@@ -24,22 +23,10 @@ LED, diodo semiconductor, unión PN, polarización directa, polarización invers
 
 Pendiente de elaboración.
 
-Se propone presentar el proyecto mediante una pieza gráfica que introduzca sus dos experiencias principales: la detección de luz y el procesamiento de señales, y la estimación de posición mediante un arreglo de dos sensores.
-
 # Imagen tipo banner
 
-Pendiente de incorporar. Se utilizará una fotografía general del montaje implementado.
+Pendiente de elaboración.
 
 # Vídeo del proyecto
 
-Se propone elaborar un vídeo demostrativo que incluya:
-
-La necesidad educativa que motiva el proyecto.
-
-La solución planteada y los módulos electrónicos utilizados.
-
-Los criterios de selección de los componentes y tecnologías.
-
-Una demostración del funcionamiento desde el punto de vista del usuario.
-
-Las conclusiones obtenidas y las posibles mejoras futuras.
+Pendiente de elaboración.
