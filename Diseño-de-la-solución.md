@@ -4,7 +4,7 @@
 
 # Diagrama tecnológico:
 
-<img width="1465" height="933" alt="tecnologico" src="https://github.com/user-attachments/assets/71cc8f60-230d-45e1-9fbd-ebb24dae3ece" />
+<img width="1465" height="600" alt="tecnologico" src="https://github.com/user-attachments/assets/71cc8f60-230d-45e1-9fbd-ebb24dae3ece" />
 
 Flujo general del proyecto:
 
