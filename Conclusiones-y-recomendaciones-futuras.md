@@ -1,4 +1,4 @@
-1. Conclusiones
+# Conclusiones
 
 El desarrollo del Pequeño laboratorio de sensores LED permitió comprobar experimentalmente que los LED convencionales pueden utilizarse como elementos fotosensibles cuando se polarizan inversamente, generando señales eléctricas ante la incidencia de luz.
 
@@ -12,13 +12,14 @@ Finalmente, la integración de Bluetooth y una aplicación móvil permitió ampl
 
 El proyecto demuestra que es posible construir una experiencia educativa de bajo costo utilizando componentes accesibles, sin necesidad de recurrir exclusivamente a sensores especializados.
 
-2. Recomendaciones y trabajos futuros
+# Recomendaciones y trabajos futuros
 
 Se identifican las siguientes posibilidades de ampliación:
 
-Fabricar una PCB definitiva que facilite el montaje y la reutilización del proyecto.
+Reevaluar la posibilidad de fabricar una PCB definitiva que, si bien puede facilitar la reutilización del proyecto, también puede limitar la posibildad
+educativa de realizar manualmente el monajte en una protoboard como ejercicio adicional.
 
-Diseñar una estructura transparente que proteja los circuitos y permita observar sus componentes.
+Diseñar, de ser el caso, una carcasa transparente que proteja los circuitos y permita observar sus componentes.
 
 Mejorar la calibración de los sensores para compensar diferencias de sensibilidad y condiciones de iluminación ambiental.
 
@@ -28,20 +29,24 @@ Ampliar la aplicación móvil mediante gráficas en tiempo real y registro de me
 
 Incorporar pruebas comparativas con fotodiodos comerciales para estudiar las diferencias de sensibilidad y comportamiento.
 
-3. Referentes y documentación consultada
+# Referentes y documentación consultada
 
-Se incluirán las fuentes técnicas utilizadas durante el desarrollo, especialmente documentación relacionada con:
+Funcionamiento de las uniones PN y polarización de diodos:
 
-Funcionamiento de las uniones PN y polarización de diodos.
+https://en.wikipedia.org/wiki/P%E2%80%93n_junction
 
-Detección de luz mediante fotodiodos y LED.
+Detección de luz mediante fotodiodos y LED:
 
-Funcionamiento y características del microcontrolador ESP32-WROOM-32.
+https://www.youtube.com/watch?v=lp-CBikEtSk
 
-Documentación de Arduino IDE y la biblioteca BluetoothSerial.
+Setup de una ESP32 en Arduino IDE:
 
-Documentación de MIT App Inventor y sus componentes de comunicación Bluetooth.
+https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
-Documentación de Falstad y KiCad.
+Documentación de MIT App Inventor y sus componentes de comunicación Bluetooth:
 
-Las referencias bibliográficas específicas se completarán con los documentos y manuales efectivamente consultados durante el desarrollo.
+https://appinventor.mit.edu/explore/library
+
+Tutorial de KiCad:
+
+https://liascript.github.io/course/?https://raw.githubusercontent.com/johnnycubides/taller-ing-electronical-UNAL/main/README.md#8
