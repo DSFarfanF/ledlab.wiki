@@ -16,6 +16,8 @@ Sus funciones principales son:
 
 El procesamiento se realiza localmente en la ESP32, por lo que la adquisición de datos y el control del indicador no dependen de la conexión con el teléfono.
 
+Enlace: https://github.com/DSFarfanF/ledlab/blob/main/ledlab_esp32/ledlab_esp32.ino
+
 # Software de la aplicación móvil:
 
 * La aplicación fue desarrollada mediante MIT App Inventor para dispositivos Android.
