@@ -32,7 +32,7 @@ Se desarrolló el diseño electrónico y su correspondiente distribución de com
 
 * Representación tridimensional del diseño final:
 
-<img width="1337" height="754" alt="labled_card" src="https://github.com/user-attachments/assets/de4626ee-d1a6-491c-b917-6716cab8677c" />
+<img width="1337" height="500" alt="labled_card" src="https://github.com/user-attachments/assets/de4626ee-d1a6-491c-b917-6716cab8677c" />
 
 La implementación física se mantiene modular. En particular, se considera conveniente utilizar un conector hembra tipo header para la conexión de la ESP32, evitando soldar directamente la placa de desarrollo y permitiendo retirarla o reutilizarla.
 
