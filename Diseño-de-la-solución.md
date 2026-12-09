@@ -6,7 +6,7 @@
 
 <img width="1465" height="600" alt="tecnologico" src="https://github.com/user-attachments/assets/71cc8f60-230d-45e1-9fbd-ebb24dae3ece" />
 
-Flujo general del proyecto:
+# Flujo general del proyecto:
 
 El funcionamiento desde el punto de vista del usuario se divide en dos experiencias.
 
