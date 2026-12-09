@@ -1,47 +1,39 @@
-Esta sección recopila los principales acontecimientos del proceso de desarrollo, incluyendo experimentos, dificultades, ajustes y resultados obtenidos.
+# Exploración de los LED como sensores
 
-1. Exploración de los LED como sensores
+* Durante las primeras pruebas se evaluó la respuesta fotosensible de distintos LED convencionales.
 
-Durante las primeras pruebas se evaluó la respuesta fotosensible de distintos LED convencionales.
+* Se identificó que los LED amarillos ofrecían una respuesta aprovechable para la detección de luz, contrario a lo que ocurrió con LEDs de color azul, rojo, y en menor medida, el verde, cuyas fotocorrientes producidas por la incidencia de la luz de la linterna no era siquiera perceptible por el multímetro.
 
-Se identificó que los LED amarillos ofrecían una respuesta aprovechable para la detección de luz en las condiciones experimentales utilizadas.
+* Este hallazgo permitió establecer la base del proyecto sin necesidad de adquirir fotodiodos comerciales.
 
-Este hallazgo permitió establecer la base del proyecto sin necesidad de adquirir fotodiodos comerciales.
+## Desarrollo del circuito analógico
 
-2. Desarrollo del circuito analógico
+* Se implementó una primera etapa de detección y amplificación utilizando transistores.
 
-Se implementó una primera etapa de detección y amplificación utilizando transistores.
+* Las pruebas permitieron comprobar que la pequeña corriente generada por el LED sensor podía aprovecharse para controlar otro LED mediante etapas de amplificación.
 
-Las pruebas permitieron comprobar que la pequeña corriente generada por el LED sensor podía aprovecharse para controlar otro LED mediante etapas de amplificación.
+* Se observó que la respuesta del indicador era relativamente abrupta, aunque el circuito funciona mediante procesamiento analógico.
 
-Se observó que la respuesta del indicador era relativamente abrupta, aunque el circuito funciona mediante procesamiento analógico.
+## Implementación digital
 
-3. Implementación digital
+* Se incorporó una ESP32 para adquirir la señal del sensor y procesarla digitalmente.
 
-Se incorporó una ESP32 para adquirir la señal del sensor y procesarla digitalmente.
+* La mayor impedancia de entrada del sistema de medición permitió aprovechar variaciones pequeñas de la señal sin exigir al sensor una corriente considerable.
 
-La mayor impedancia de entrada del sistema de medición permitió aprovechar variaciones pequeñas de la señal sin exigir al sensor una corriente considerable.
+* Mediante PWM se obtuvo un control gradual del brillo del indicador.
 
-Mediante PWM se obtuvo un control gradual del brillo del indicador.
+## Desarrollo del arreglo de sensores
 
-4. Desarrollo del arreglo de sensores
+* Se implementaron dos LED amarillos sensores dispuestos consecutivamente.
 
-Se implementaron dos LED amarillos sensores dispuestos consecutivamente.
+* A partir de sus lecturas se desarrolló un cálculo de posición relativa basado en la contribución de cada sensor a la señal total recibida.
 
-A partir de sus lecturas se desarrolló un cálculo de posición relativa basado en la contribución de cada sensor a la señal total recibida.
+* Esto permitió construir una experiencia de estimación horizontal de una fuente luminosa.
 
-Esto permitió construir una experiencia de estimación horizontal de una fuente luminosa.
-
-5. Comunicación inalámbrica
-
-Se integró Bluetooth clásico para transmitir los resultados de la ESP32 a un teléfono Android.
-
-Durante las primeras pruebas se identificó una acumulación de datos anteriores en el búfer de recepción de la aplicación.
-
-El problema se resolvió configurando correctamente el delimitador de los mensajes y modificando la recepción para conservar la lectura más reciente disponible.
-
-6. Integración final
+## Integración final
 
 Se integraron los módulos electrónicos y la aplicación móvil en una experiencia interactiva que permite observar los fenómenos descritos y realizar pruebas directamente con la linterna del teléfono.
 
-Se incorporarán fotografías y capturas de pantalla que documenten estas etapas
+<img width="1600" height="500" alt="proto_1" src="https://github.com/user-attachments/assets/b3357d1f-7049-49b2-bb8c-d7d305c79889" />
+
+<img width="1600" height="800" alt="proto_2" src="https://github.com/user-attachments/assets/9eb330a4-f6af-4013-96bd-84e62cc239ff" />
