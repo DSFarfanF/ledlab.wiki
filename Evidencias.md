@@ -36,4 +36,4 @@ Se integraron los módulos electrónicos y la aplicación móvil en una experien
 
 <img width="1600" height="500" alt="proto_1" src="https://github.com/user-attachments/assets/b3357d1f-7049-49b2-bb8c-d7d305c79889" />
 
-<img width="1600" height="800" alt="proto_2" src="https://github.com/user-attachments/assets/9eb330a4-f6af-4013-96bd-84e62cc239ff" />
+<img width="1600" height="700" alt="proto_2" src="https://github.com/user-attachments/assets/9eb330a4-f6af-4013-96bd-84e62cc239ff" />
