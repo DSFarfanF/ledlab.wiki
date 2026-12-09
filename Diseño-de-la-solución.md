@@ -1,4 +1,4 @@
-# Diagramas de caja negra
+# Diagrama de caja negra
 
 <img width="1249" height="600" alt="cajas_negras" src="https://github.com/user-attachments/assets/f3f28da7-101a-4570-9683-f007d2abc85e" />
 
