@@ -1,12 +1,6 @@
-1. Diagramas de caja negra
+# Diagramas de caja negra
 
-Pendiente de incorporar.
-
-Se propone representar los dos módulos principales del proyecto:
-
-Módulo de detección y comparación de procesamiento analógico y digital.
-
-Módulo de estimación de posición mediante dos sensores y visualización móvil.
+<img width="1249" height="823" alt="cajas_negras" src="https://github.com/user-attachments/assets/f3f28da7-101a-4570-9683-f007d2abc85e" />
 
 2. Diagramas tecnológicos
 
