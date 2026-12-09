@@ -1,35 +1,43 @@
-1. Simulaciones
+# Simulaciones
 
 Se realizaron simulaciones electrónicas mediante Falstad para estudiar el comportamiento de los circuitos de detección y amplificación.
 
 Las simulaciones permitieron explorar las relaciones entre la señal del sensor, las etapas de transistores y la respuesta de los indicadores luminosos antes y durante la implementación física.
 
-Se incorporarán las simulaciones correspondientes como evidencia complementaria del diseño.
+* Primera simulación de un LED polarizado inversamente:
 
-2. Diseños y esquemas preliminares
+https://www.falstad.com/circuit/circuitjs.html?ctz=DwYwlgTgBAZgvAIgIwKgFwM6IAwDpsEECsqYIiAzHkhQGwAcd99DSAnLbaiAEaL0ooABz4Ii2VADcIiElAC2mWQFMAtEhQA+AFBQowAPJQAHvwoAmKPWxQA7OZtJaE2DlQZyCCQHode4ADuJmaW1lYE4ajwXgi+uvpBpgiMluq04TZpUW5x-gAyAKIAIsHJEWHWmU7ZMQoA9ogAJsowAIYArgA2aKqdyo3cMsjcAOaIgrxuCjyeeNgoufpgpSlQaVYWka61IO3juPRqtrF++tBJqxWbDvQ1LkNIDoQ+p8AASiub66uq1jXVUAC0Rc8laxkkslIQzm8xO8WAI0+lhuG2RABYXMC4f46lBlAA7KYYISIWhomrGcyoEkxU7+IRQCG1DyQxbAbx1V6tRoAKzxiHJeLAUwJiAAwu0IBACWgoAAKACCAEpUPJCbV5EkYYQqVAMGhxZLpfi0HD2eAIDogA
 
-Se incorporarán los esquemas y representaciones utilizados durante el desarrollo experimental, incluyendo las conexiones de los sensores, las etapas de transistores y la integración con el microcontrolador.
+* Segunda simulación de la señal amplificada y usada para conmutar la alimentación de un LED indicador:
 
-3. Diseño de PCB en KiCad
+https://www.falstad.com/circuit/circuitjs.html?ctz=DwYwlgTgBAZgvAIgIwKgFwM6IAwDpsEECsqYIOuSA7EgBy0BsAnAExG0u1MDMnDqIAEaIiLVAAdhCItlQA3CCNQBbTCICmAWiQoAfACgoUYNAAeiNgyiXrRK91oAWVPASyoi5C0IEEAegMjYAAlKHMEbgZaKCQGbChI6KZ+WERY1AB3V3dlAENTOSUoSAoCFADDYwBzMMQ46MdYqHqoR0daFxx-QOMwWoQbWPibS063AQBXUp8kJiomBcWlxapuypN+xJi4hKjrR3ds1E8kH1kKoLRNyNt7PdHU8ahxADs01EF1NN8oZQB7RAAE3UMFyEwANmh5AAhACiFCIjgYzFYVGwDmYzigcmhAGFEJpuLh5skWI4mKcFrwqI5uGsgmYLHZbgkbg8jh5voR6cYMpt7lQWLtog4sUcLrz+jZRcKEk4xucesA+eEWkNmthoiwyQqecAADKwgAi-Ra3BuLUaKQ5-yBILBkM04PUgIEJwEVXeUCEXuUgnIbnw5SVjIQLRsZsius5EW4ivWKrqmtaTVpQqtuolwAA8qbkxHBbcxigoBgA-HLv07MMDhqtQdo68CSXPlyVACEMDQRCodi4QS8AwiJFkdwkNqkG1GnS+-iEJo8EQ6JPTrRsEQl0idVnExE9uryVYhpmlbutmT4mn9ocujv+leZVeM48K5LwoftvE1XETwn77xrygatr1-IJdwfJxZVFUDjENE1wm1RwWUQz9o1tTt7R7J0XTdL0QE9ZABCkHJ-VKYM-wQ5l1RQ48Xz1XcRmZFD2VvU9+WiaiqJ-Oisz+KB1DeZAZwwcQvVcUwxGeLoeiCcRsS6UsAxILM-D+JVckBAArfjEBndQwAUgTEFxCYIAgASrgACgAQQAShUQScnCPAzkkjA0EQfUJgAL2KF5wGBF40HUNZgD8cAIAMIA
+
+# Diseños y esquemas preliminares
+
+Un último esquema en Flastad permitió establecer el setup inicial para el esquemático en KiCad:
+
+https://www.falstad.com/circuit/circuitjs.html?ctz=DwYwlgTgBAZgvAIgIwKgFwM6IAwDpsEECsqYIOuSA7EgBy0BsAnAExG0u1MDMnDqIAEaIiLVAAdhCItlQA3CCNQBbTCICmAWiQoAfACgoUYNAAeiNgyiXrRK91oAWVPASyoi5C0IEEAegMjYAAlKHMEbgZaKCQGbChI6KZ+WERY1AB3V3dlAENTOSUoSAoCFADDYwBzMMQ46MdYqHqoR0daFxx-QOMwWoQbWPibS063AQBXLoqgs0REmLiEqOtHd2zUTyQfWRnjNH7uSNt7FdHU8ahxADs01EF1NN8oZQB7RAATdRhciYAbNDyABCAFFSmU6Nhtk5aNwmER2kwOMCAMKITSOXBMbH0bCOOI6WhIZx7Ez9EZ2BLHc4bDxPQjdSrADKHM5UFjLaIOZwXXY9ZnkynczkJJxjPlMlnhFpDZrYaIsFg8jakgAyIIAIv0WkcrC1GilaW9Pt9fgDNH91B8BFsBFU7lAhA7lIJyG58OV+XMEC0bDrIuLNvNuBKglK6vLWk1HLwo4bpvyAPLayN+9knMYoKAYN2h-b9OzDNZyhVrQNXW4IbT3R7IZ7GhBfH7-QFQOSg9F4HZIURMbBHbhEYn0QfE1GITFI7FMKiD-uzqgMbiMsOs6KyxzJRbrBOStereIxjlKnfjUnhhBH0WOVqxg2B8-9TdWWUyuIP-kXq8nqCFg8fvdwivYUFm5ACgnVLVwkVG8RiVbdywbJszTQC0rRtB0QHtZABCkHJXVKT1AIsSlZRghDeRXYwLwpKxyJpXdV3CBYyNI99KNJZNoMpQY2ipeNLhzRjjC4xBYWPegoHZeJEnLISz0-fpxOsSTaAIFSOg4xTwmUpBWCgNT4j0sQtKZSClPUzhokMmJWEQ95G1NFs0OtR1bUdbCsydS4XVzD0qOAPodNjYyDNjKzyxAKZ3W7Gdp3ihKZwC71lKssKOXvSi6S8HYAtCYKOVC3TOEzFIsi6F58kKaRSE8LsoQCmoCrjdLWnacDqn6bZIwNGICAadrTKCfL6XXfTuvXEqLnSKByp8qqihKGKGtJb0Jo0vqepm2ktm8HwAqC0bbMK-qNMi6L6sIPSqES26qAC8zwhnOjJOe477JNZtzUtVyQHcrDMLwlQCJioimKO0K3uMjqBXCda0reiKhpErrTrSrhTk02l5LzEJBSsIdCr4zLXBmuacgWmrijq-AVv5R6SIJ-S0xMo0HOQ5yfownCPMB50Qa7MHOu4vV0xsKg8Rh70bEJk5fzsrLPCOXHXigdRKyQZds3EB1XFMEydfGHognENsKpx-AqCJNgAr8V5+VyD4ACs1fmVB1DACr1cQFEJggCB1YOAAKABBABKFRKxycJLoIEyMDQRBVQmAAvYprnAL5rjQdQEgCx2XdrEN3c9y5vYQX3-cDqBQ4jl4o5UGPacIePE4QZO07ADOwCznOYnz53XYie61dL9xy8rgPs5r8PI4q5Qm52Vuk9T9PM8D3OxAqYA-HACADCAA
+
+* Esquemático del circuito:
+
+[labled.pdf](https://github.com/user-attachments/files/36076543/labled.pdf)
+
+# Diseño de PCB en KiCad
 
 Se desarrolló el diseño electrónico y su correspondiente distribución de componentes y conexiones mediante KiCad.
 
-Se dispone de los siguientes recursos:
+* Diseño de distribución y ruteo de la PCB:
 
-Esquemático del circuito en PDF y PNG.
+[labled_routes.pdf](https://github.com/user-attachments/files/36076713/labled_routes.pdf)
 
-Diseño de distribución y ruteo de la PCB.
+* Representación tridimensional del diseño final:
 
-Representación tridimensional del diseño final.
+<img width="1337" height="754" alt="labled_card" src="https://github.com/user-attachments/assets/de4626ee-d1a6-491c-b917-6716cab8677c" />
 
 La implementación física se mantiene modular. En particular, se considera conveniente utilizar un conector hembra tipo header para la conexión de la ESP32, evitando soldar directamente la placa de desarrollo y permitiendo retirarla o reutilizarla.
 
 La alimentación puede realizarse mediante el conector USB de la propia ESP32, siempre que el diseño de la placa permita distribuir adecuadamente su alimentación a los circuitos externos y se respeten los límites de corriente y tensión de la placa.
 
-4. Fabricación e implementación física
-
-La fabricación de la PCB no forma parte de la implementación actualmente terminada. El diseño se conserva como una propuesta de integración futura.
-
-Por el momento, los circuitos se encuentran implementados y probados mediante protoboard.
+# Fabricación e implementación física
 
 Se deja abierta la posibilidad de fabricar la PCB en una etapa posterior, una vez revisadas las necesidades de conexión, alimentación y distribución de componentes.
