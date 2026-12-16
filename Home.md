@@ -21,6 +21,6 @@ La propuesta busca que el usuario no sea únicamente un espectador, sino que pue
 
 LED, diodo semiconductor, unión PN, polarización directa, polarización inversa, fotodetección, fotodiodo, fotocorriente, transistores, amplificación analógica, conversión analógico-digital, ESP32, PWM, Bluetooth, procesamiento de señales.
 
-#Video del proyecto
+# Video del proyecto
 
 https://youtu.be/A3o65GngVrA
