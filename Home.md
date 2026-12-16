@@ -4,6 +4,8 @@
 
 David Santiago Farfán Fontalvo
 
+Mahia Alejandra Vanegas Parrado
+
 # Descripción e introducción
 
 El Pequeño laboratorio de sensores LED es una propuesta didáctica que busca explorar algunos principios fundamentales de los semiconductores y el procesamiento electrónico de señales.
