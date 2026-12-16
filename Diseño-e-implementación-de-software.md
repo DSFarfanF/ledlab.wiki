@@ -32,19 +32,27 @@ Enlace: https://github.com/DSFarfanF/ledlab/blob/main/ledlab_esp32/ledlab_esp32.
 
 Modificaciones de la Interfaz gráfica al llevar la conexión Bluethoot:
 
-<img width="841" height="572" alt="image" src="https://github.com/user-attachments/assets/7720db1a-3d06-43f3-9e81-c3804bc091b9" />
+![Texto alternativo](https://github.com/user-attachments/assets/7720db1a-3d06-43f3-9e81-c3804bc091b9)
+
+*Figura 7: Se muestran los bloques encargados de listar los dispositivos Bluetooth disponibles, establecer la conexión con el dispositivo seleccionado y habilitar los elementos de la interfaz una vez completada la conexión.*
 
 Configuración inicial: intervalo del loop principal, interfaz y caracter delimitador: 
 
-<img width="447" height="288" alt="image" src="https://github.com/user-attachments/assets/3c4c7b5b-6cda-4dc7-b7f2-8462814ee4df" />
+![Texto alternativo](https://github.com/user-attachments/assets/3c4c7b5b-6cda-4dc7-b7f2-8462814ee4df)
+
+*Figura 8: Bloques ejecutados al iniciar la aplicación. Se configuran las propiedades iniciales de la interfaz, el temporizador principal y los parámetros de comunicación Bluetooth.*
 
 Loop principal: movimiento del cursor y recepción iterativa de bytes:
 
-<img width="1020" height="667" alt="image" src="https://github.com/user-attachments/assets/2293c9b1-f5d1-4418-99b9-74e15feedf46" />
+![Texto alternativo](https://github.com/user-attachments/assets/2293c9b1-f5d1-4418-99b9-74e15feedf46)
+
+*Figura 9: Implementación del ciclo principal de recepción de datos. La aplicación lee los valores recibidos desde la ESP32 a través de Bluetooth, los procesa y actualiza la representación gráfica en pantalla.*
 
 Presentación de la guía:
 
-<img width="457" height="703" alt="image" src="https://github.com/user-attachments/assets/9b30315c-3310-40bd-beb8-bb88726e38de" />
+![Texto alternativo](https://github.com/user-attachments/assets/9b30315c-3310-40bd-beb8-bb88726e38de)
+
+*Figura 10: Lógica utilizada para mostrar diferentes imágenes guía según el estado o posición detectada por la aplicación, proporcionando retroalimentación visual al usuario.*
 
 # Interacción entre interfaces
 
