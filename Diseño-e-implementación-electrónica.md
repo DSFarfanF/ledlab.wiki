@@ -28,11 +28,28 @@ Se desarrolló el diseño electrónico y su correspondiente distribución de com
 
 * Diseño de distribución y ruteo de la PCB:
 
-[labled_routes.pdf](https://github.com/user-attachments/files/36076713/labled_routes.pdf)
+![Texto alternativo](https://github.com/user-attachments/assets/2356bebf-19cf-40b9-b66b-0d0264048fa3)
+
+*Figura 3: Diseño de la PCB con su ruteo y componentes.*
+
 
 * Representación tridimensional del diseño final:
 
-<img width="1337" height="500" alt="labled_card" src="https://github.com/user-attachments/assets/de4626ee-d1a6-491c-b917-6716cab8677c" />
+![Texto alternativo](https://github.com/user-attachments/assets/de4626ee-d1a6-491c-b917-6716cab8677c)
+
+*Figura 4: Modelo en 3D de la PCB donde se evidencian los componentes usados en el proyecto.*
+
+* PCB Fabricada
+
+![Texto alternativo](https://github.com/user-attachments/assets/3edcb85d-ed6f-445b-860f-00d8fdd5f21b)
+
+*Figura 5: Imagen de la PCB en físico con los componentes del proyecto (LEDS, resistencias, transistores y ESP32).*
+
+* Soldadura de la PCB
+![Texto alternativo](https://github.com/user-attachments/assets/80fb55d1-89db-4744-9f0c-04f437c96e82)
+
+*Figura 6: Imagen de la parte trasera de la PCB con los componentes soldados.*
+
 
 La implementación física se mantiene modular. En particular, se considera conveniente utilizar un conector hembra tipo header para la conexión de la ESP32, evitando soldar directamente la placa de desarrollo y permitiendo retirarla o reutilizarla.
 
