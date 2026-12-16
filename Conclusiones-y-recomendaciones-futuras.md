@@ -29,6 +29,8 @@ Ampliar la aplicación móvil mediante gráficas en tiempo real y registro de me
 
 Incorporar pruebas comparativas con fotodiodos comerciales para estudiar las diferencias de sensibilidad y comportamiento.
 
+Mejorar el diseño de la PCB para evitar que las rutas se crucen y afecten al funcionamiento del circuito.
+
 # Referentes y documentación consultada
 
 Funcionamiento de las uniones PN y polarización de diodos:
