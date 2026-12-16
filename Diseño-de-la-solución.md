@@ -1,10 +1,14 @@
 # Diagrama de cajas negras:
 
-<img width="1249" height="600" alt="cajas_negras" src="https://github.com/user-attachments/assets/f3f28da7-101a-4570-9683-f007d2abc85e" />
+![Texto alternativo](https://github.com/user-attachments/assets/f3f28da7-101a-4570-9683-f007d2abc85e)
+
+*Figura 1: Se muestra el diagrama de cajas negras, mostrando la relación de los componentes y la interacción entre el usuario y el proyecto.*
 
 # Diagrama tecnológico:
 
-<img width="1465" height="600" alt="tecnologico" src="https://github.com/user-attachments/assets/71cc8f60-230d-45e1-9fbd-ebb24dae3ece" />
+![Texto alternativo](https://github.com/user-attachments/assets/71cc8f60-230d-45e1-9fbd-ebb24dae3ece)
+
+*Figura 2: Se muestra la ruta de funcionamiento interno del circuito, desde la recepción de la luz hasta la salida en la aplicación.*
 
 # Flujo general del proyecto:
 
